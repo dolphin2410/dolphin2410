@@ -4,6 +4,7 @@
 
 - Sejong Science High School 17 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(24.03.01 ~ 26.02.07)
 - SNU College of Liberal Studies 26 &nbsp;&nbsp;&nbsp;(25.12.11 ~ )
+- Biology & Computer Science Major
 
 ## Projects
 
